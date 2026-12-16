@@ -1,0 +1,9 @@
+export const ENDPOINT = '/api/diddenpoop123';
+export const QUEUE_FADE_MS = 1800;
+export const OPEN_IN_BROWSER_KEY = 'leaf_open_in_browser';
+export const QUALITY_KEY = 'leaf_quality';
+export const REDUCE_MOTION_KEY = 'leaf_reduce_motion';
+export const AUTO_START_KEY = 'leaf_autostart';
+export const QUEUE_KEY = 'leaf_queue';
+export const QUALITIES = ['normal', '144p', '360p', '480p', '720p'];
+export const MAX_QUEUE = 6;
